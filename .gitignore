@@ -1,0 +1,16 @@
+node_modules/
+out.mjs
+frontend.bundle.txt
+.env
+.env.*
+!.env.example
+.dev.vars*
+.wrangler/
+*.log
+*.zip
+*.pem
+*.key
+*.session
+.DS_Store
+
+wrangler.jsonc

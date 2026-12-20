@@ -1,0 +1,18 @@
+{
+  "name": "telemind",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "sh build.sh",
+    "test": "npm run build && node test.mjs && node bot-test.mjs && node page-test.mjs && node mcp-pro-test.mjs"
+  },
+  "dependencies": {
+    "qrcode-generator": "2.0.4",
+    "teleproto": "1.237.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  },
+  "version": "9.0.0",
+  "license": "MIT"
+}

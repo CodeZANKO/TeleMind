@@ -1,0 +1,1 @@
+alter table public.telegram_vault drop constraint telegram_vault_slot_check, add constraint telegram_vault_slot_check check (slot in ('account','pending','preferences') or slot ~ '^oauth:[a-f0-9]{64}$');
